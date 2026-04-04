@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Faria Mozahid Othoy</title>
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Fari<span>a</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <div class="page-hero">
+      <div class="container">
+        <h1>Projects</h1>
+        <p>Engineering work and hands-on builds</p>
+        <div class="divider"></div>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+
+        <div class="section-title">
+          <h2>My Projects</h2>
+          <p>A selection of academic and personal engineering projects</p>
+          <div class="divider"></div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- ===== Project 1: TrashBot ===== -->
+          <div class="project-card">
+
+            <!-- IMAGE AREA: swap placeholder with <img> once you have a photo -->
+            <div class="project-img">
+              <!-- To add image: remove the placeholder div below and uncomment the img tag -->
+              <!-- <img src="images/trashbot.jpg" alt="TrashBot" /> -->
+              <div class="project-img-placeholder">
+                <div class="proj-icon"><img src="images/project.jpeg" alt="TrashBot" /></div>
+                <span>Add Project Image</span>
+              </div>
+            </div>
+
+            <div class="project-header">
+              <div class="project-number">Project 01</div>
+              <h3>TrashBot — Autonomous Smart Dustbin Robot</h3>
+            </div>
+            <div class="project-body">
+              <p class="project-desc">
+                TrashBot is an autonomous waste management robot that detects approaching users and opens its lid
+                automatically, sorts waste using servo-driven mechanisms, and incorporates rain detection. Controlled by
+                an ESP32 microcontroller with a multi-servo actuation system.
+              </p>
+              <div class="project-meta">
+                <div class="meta-row">
+                  <span class="meta-label">Platform</span>
+                  <span class="meta-val">ESP32 (38-pin) + L298N Motor Driver</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Sensors</span>
+                  <span class="meta-val">HC-SR04 Ultrasonic, Rain Sensor</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Actuators</span>
+                  <span class="meta-val">2× MG996R Servo, 3× MG90S Servo</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Power</span>
+                  <span class="meta-val">LM2596 Buck Converter</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">ESP32</span>
+                <span class="project-tag">Robotics</span>
+                <span class="project-tag">C/C++</span>
+                <span class="project-tag">IoT</span>
+                <span class="project-tag">Servo Control</span>
+                <span class="project-tag">Automation</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== Project 2: Digital Stopwatch ===== -->
+          <div class="project-card">
+
+            <div class="project-img">
+              <!-- <img src="images/stopwatch.jpg" alt="Digital Stopwatch" /> -->
+              <div class="project-img-placeholder">
+                <div class="proj-icon"><img src="images/Digital-Stopwatch.jpg" alt="Digital Stopwatch" /></div>
+                <span>Add Project Image</span>
+              </div>
+            </div>
+
+            <div class="project-header">
+              <div class="project-number">Project 02</div>
+              <h3>Digital Stopwatch — AT89C51 Microcontroller</h3>
+            </div>
+            <div class="project-body">
+              <p class="project-desc">
+                A fully functional digital stopwatch designed and simulated in Proteus using the AT89C51
+                microcontroller. Features start, stop, and reset controls with time shown on a 7-segment display. Code
+                compiled in Keil µVision.
+              </p>
+              <div class="project-meta">
+                <div class="meta-row">
+                  <span class="meta-label">MCU</span>
+                  <span class="meta-val">AT89C51 (8051 family)</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Display</span>
+                  <span class="meta-val">7-Segment Display (multiplexed)</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">IDE</span>
+                  <span class="meta-val">Keil µVision</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Simulation</span>
+                  <span class="meta-val">Proteus Design Suite</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">AT89C51</span>
+                <span class="project-tag">Proteus</span>
+                <span class="project-tag">Keil</span>
+                <span class="project-tag">C / Assembly</span>
+                <span class="project-tag">Embedded</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== Project 3: AM/FM Modulation ===== -->
+          <div class="project-card">
+
+            <div class="project-img">
+              <!-- <img src="images/amfm.jpg" alt="AM FM Modulation" /> -->
+              <div class="project-img-placeholder">
+                <div class="proj-icon"><img src="images/fm.jpg" alt="AM FM Modulation" /></div>
+                <span>Add Project Image</span>
+              </div>
+            </div>
+
+            <div class="project-header">
+              <div class="project-number">Project 03</div>
+              <h3>AM/FM Modulation Analysis — Communication Lab</h3>
+            </div>
+            <div class="project-body">
+              <p class="project-desc">
+                Experimental study of AM and FM modulation systems. Designed modulation circuits, measured modulation
+                index with an oscilloscope, and explored end-to-end AM radio transmission and reception in the
+                communications lab.
+              </p>
+              <div class="project-meta">
+                <div class="meta-row">
+                  <span class="meta-label">Topics</span>
+                  <span class="meta-val">AM, FM, Modulation Index, Radio Rx/Tx</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Tools</span>
+                  <span class="meta-val">Function Generator, Oscilloscope</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Software</span>
+                  <span class="meta-val">MATLAB / Simulink</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">AM/FM</span>
+                <span class="project-tag">MATLAB</span>
+                <span class="project-tag">Simulink</span>
+                <span class="project-tag">Signal Analysis</span>
+                <span class="project-tag">Lab Work</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== Project 4: FDM/TDM ===== -->
+          <div class="project-card">
+
+            <div class="project-img">
+              <!-- <img src="images/fdmtdm.jpg" alt="FDM TDM Multiplexing" /> -->
+              <div class="project-img-placeholder">
+                <div class="proj-icon"><img src="images/multiplexing.jpg" alt="FDM TDM Multiplexing" /></div>
+                <span>Add Project Image</span>
+              </div>
+            </div>
+
+            <div class="project-header">
+              <div class="project-number">Project 04</div>
+              <h3>FDM &amp; TDM Multiplexing — Communication Systems</h3>
+            </div>
+            <div class="project-body">
+              <p class="project-desc">
+                Designed and studied FDM and TDM systems in the lab and through Simulink simulation. Multiplexed
+                multiple signals on a shared channel and successfully recovered them via demultiplexing at the receiver
+                end.
+              </p>
+              <div class="project-meta">
+                <div class="meta-row">
+                  <span class="meta-label">Topics</span>
+                  <span class="meta-val">FDM, TDM, Demultiplexing</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Tools</span>
+                  <span class="meta-val">Lab Equipment, Simulink</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Course</span>
+                  <span class="meta-val">Communication Engineering Lab</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">FDM</span>
+                <span class="project-tag">TDM</span>
+                <span class="project-tag">Multiplexing</span>
+                <span class="project-tag">Simulink</span>
+                <span class="project-tag">Communication</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 <span>Faria Mozahid Othoy</span>. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
